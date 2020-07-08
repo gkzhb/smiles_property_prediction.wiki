@@ -1,4 +1,10 @@
-# Homepage
+## Dependencies
+
+* pytorch
+* mol2vec
+  * rdkit
+* pysmiles
+* dgl
 
 ## Reading SMILES String
 
@@ -10,3 +16,4 @@
 ## Model
 
 * [Levenshtein Augmentation Improves Performance of SMILES Based Deep-Learning Synthesis Prediction](https://chemrxiv.org/articles/preprint/Levenshtein_Augmentation_Improves_Performance_of_SMILES_Based_Deep-Learning_Synthesis_Prediction/12562121)
+* [GitHub - samoturk/mol2vec: Mol2vec](https://github.com/samoturk/mol2vec)
