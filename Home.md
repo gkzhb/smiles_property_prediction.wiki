@@ -6,6 +6,8 @@
 * pysmiles
 * dgl
 
+* imbalanced-learn
+
 ## Reading SMILES String
 
 * [Chem module — ChemML documentation](https://hachmannlab.github.io/chemml/chemml.chem.html)
