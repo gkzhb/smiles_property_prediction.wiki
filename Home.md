@@ -5,8 +5,10 @@
   * rdkit
 * pysmiles
 * dgl
-
 * imbalanced-learn
+```
+conda install -c conda-forge imbalanced-learn 
+```
 
 ## Reading SMILES String
 
