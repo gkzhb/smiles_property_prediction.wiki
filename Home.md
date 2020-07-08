@@ -17,3 +17,6 @@
 
 * [Levenshtein Augmentation Improves Performance of SMILES Based Deep-Learning Synthesis Prediction](https://chemrxiv.org/articles/preprint/Levenshtein_Augmentation_Improves_Performance_of_SMILES_Based_Deep-Learning_Synthesis_Prediction/12562121)
 * [GitHub - samoturk/mol2vec: Mol2vec](https://github.com/samoturk/mol2vec)
+  * Pre-Trained Model: 
+    * [model_300dim.pkl](https://github.com/samoturk/mol2vec/blob/master/examples/models/model_300dim.pkl)
+    * We are now using [the old one](https://github.com/samoturk/mol2vec/blob/d9cb3cc3ccbab01a5265b9da41ece079199cc8e2/examples/models/model_300dim.pkl) which is 100 dim
