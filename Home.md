@@ -20,3 +20,7 @@
   * Pre-Trained Model: 
     * [model_300dim.pkl](https://github.com/samoturk/mol2vec/blob/master/examples/models/model_300dim.pkl)
     * We are now using [the old one](https://github.com/samoturk/mol2vec/blob/d9cb3cc3ccbab01a5265b9da41ece079199cc8e2/examples/models/model_300dim.pkl) which is 100 dim
+  * Tutorials:
+    * [mol2vec/examples at master · samoturk/mol2vec · GitHub](https://github.com/samoturk/mol2vec/tree/master/examples)
+    * [mol2vec_notebooks/Notebooks at master · samoturk/mol2vec_notebooks · GitHub](https://github.com/samoturk/mol2vec_notebooks/tree/master/Notebooks)
+  * Documentations: [Mol2vec documentation — mol2vec 0.1 documentation](https://mol2vec.readthedocs.io/en/latest/)
