@@ -6,7 +6,13 @@
 * pysmiles
 * dgl
 * imbalanced-learn
-```
+
+```bash
+conda install pytorch torchvision cudatoolkit=10.2 -c pytorch
+pip install git+https://github.com/samoturk/mol2vec
+conda install -c rdkit rdkit
+pip install pysmiles
+conda install -c dglteam dgl
 conda install -c conda-forge imbalanced-learn 
 ```
 
