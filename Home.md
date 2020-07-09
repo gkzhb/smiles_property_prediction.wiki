@@ -38,4 +38,3 @@ conda install -c conda-forge imbalanced-learn
 
 * [imblearn - 'RandomOverSampler' object has no attribute '_validate_data' - Stack Overflow](https://stackoverflow.com/questions/62375457/randomoversampler-object-has-no-attribute-validate-data)
   * minimum sklearn version is 0.23.0: `conda install scikit-learn=0.23.0`
-  * But I failed to install the above sklearn
