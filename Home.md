@@ -33,8 +33,3 @@ conda install -c conda-forge imbalanced-learn
     * [mol2vec/examples at master · samoturk/mol2vec · GitHub](https://github.com/samoturk/mol2vec/tree/master/examples)
     * [mol2vec_notebooks/Notebooks at master · samoturk/mol2vec_notebooks · GitHub](https://github.com/samoturk/mol2vec_notebooks/tree/master/Notebooks)
   * Documentations: [Mol2vec documentation — mol2vec 0.1 documentation](https://mol2vec.readthedocs.io/en/latest/)
-
-## Problems
-
-* [imblearn - 'RandomOverSampler' object has no attribute '_validate_data' - Stack Overflow](https://stackoverflow.com/questions/62375457/randomoversampler-object-has-no-attribute-validate-data)
-  * minimum sklearn version is 0.23.0: `conda install scikit-learn=0.23.0`
