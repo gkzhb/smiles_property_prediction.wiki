@@ -29,7 +29,6 @@ conda install -c conda-forge imbalanced-learn
 * [GitHub - samoturk/mol2vec: Mol2vec](https://github.com/samoturk/mol2vec)
   * Pre-Trained Model: 
     * [model_300dim.pkl](https://github.com/samoturk/mol2vec/blob/master/examples/models/model_300dim.pkl)
-    * We are now using [the old one](https://github.com/samoturk/mol2vec/blob/d9cb3cc3ccbab01a5265b9da41ece079199cc8e2/examples/models/model_300dim.pkl) which is 100 dim
   * Tutorials:
     * [mol2vec/examples at master · samoturk/mol2vec · GitHub](https://github.com/samoturk/mol2vec/tree/master/examples)
     * [mol2vec_notebooks/Notebooks at master · samoturk/mol2vec_notebooks · GitHub](https://github.com/samoturk/mol2vec_notebooks/tree/master/Notebooks)
